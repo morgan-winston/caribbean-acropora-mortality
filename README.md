@@ -5,4 +5,5 @@ This repository contains the following R scripts to analyze <i>Acropora</i> mort
 <i>caribbean_acropora_spatial_analysis.R:</i> This script runs Bayesian ordered beta regression models to assess geographic variation in mortality.<br>
 <i>caribbean_acropora_drivers_analysis.R:</i> This script runs Bayesian logistic regression models to assess the impacts of depth, recent heat stress, and historical heat stress expsoure on mortality.
 
+Please contact Morgan Pomeroy (morgan.pomeroy@noaa.gov) with any questions.
 
